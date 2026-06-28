@@ -6,6 +6,10 @@ The project includes data preprocessing, feature engineering, model training, de
 
 ---
 
+## 🚀 Live Demo
+
+👉 **Live Application:** https://water-potability-predictor-2025.streamlit.app/
+
 ## 🚀 Features
 
 - Predicts whether water is potable or non-potable
